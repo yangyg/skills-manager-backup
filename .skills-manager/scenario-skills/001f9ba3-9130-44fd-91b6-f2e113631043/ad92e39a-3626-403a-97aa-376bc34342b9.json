@@ -7,7 +7,7 @@
     "claude_code": true,
     "cline": true,
     "codebuddy": true,
-    "codex": false,
+    "codex": true,
     "cursor": true,
     "deepseek_harness": true,
     "github_copilot": true,
